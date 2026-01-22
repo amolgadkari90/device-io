@@ -1,0 +1,11 @@
+# Maven
+target/
+*.jar
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
